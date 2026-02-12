@@ -20,32 +20,20 @@ Building production-grade AI systems using GPT, vector databases, and real-time 
 
 ---
 
-## 🔥 Featured AI Projects
+🔥 Featured AI Projects
 
-### 🧩 MultiModal AI Assistant — LLM SaaS Platform
-Production-ready AI assistant platform with RAG, vector search, and real-time voice AI.
+🧩 MultiModal AI Assistant — LLM SaaS Platform
 
-- OpenAI GPT-4 + LangChain orchestration  
-- Pinecone vector database (semantic retrieval)  
-- AI agents with function calling  
-- Real-time voice AI pipeline  
-- Multi-channel deployment (chat, voice, SMS, phone)  
-- Token tracking + Stripe billing  
+Production-grade AI assistant platform built using RAG architecture, vector search, and real-time multi-modal AI.
 
-🔗 Repo: https://github.com/cantdoitbye/MultiModal-ai-assistant  
+Architecture: RAG pipeline, vector retrieval, streaming inference, multi-tenant SaaS
 
----
-
-### 🎓 Ooumph AI Skill & Field Lab *(Private Repo)*
-AI system converting real-world practical lab work into structured skill evidence.
-
-- Vision + OCR analysis  
-- Whisper audio transcription  
-- Structured report generation  
-- Formula extraction & numeric computation  
-- Skill tagging & portfolio generation  
-
-🚀 Live demo: Coming soon  
+• OpenAI GPT-4 + LangChain orchestration  
+• Pinecone vector database (semantic retrieval)  
+• AI agents with function calling  
+• Real-time voice AI pipeline (<2s latency)  
+• Multi-channel deployment (chat, voice, SMS, phone)  
+• Token tracking + Stripe billing for high-volume usage 
 
 ---
 
