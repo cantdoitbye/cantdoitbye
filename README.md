@@ -16,8 +16,6 @@ Building production-grade AI systems using GPT, vector databases, and real-time 
 - 📊 Designing scalable AI platforms with async processing  
 - 🎓 Building AI-powered education systems at **Ooumph**  
 
-🌐 Product I work on: https://web.ooumph.com  
-
 ---
 
 🔥 Featured AI Projects
